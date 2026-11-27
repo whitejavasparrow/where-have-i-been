@@ -1,0 +1,467 @@
+html {
+  max-width: 1024px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+* {
+  position: relative;
+  padding: 0;
+  margin: 0;
+  font-family: "Baloo Chettan 2", cursive;
+  font-size: 30px;
+  color: white;
+}
+
+@keyframes slide-in-title {
+  0% {
+    opacity: 0%;
+  }
+  50% {
+    opacity: 100%;
+    text-align: center;
+    padding-top: 20vh;
+    font-size: 30px;
+    line-height: 45px;
+  }
+  100% {
+    opacity: 0%;
+    text-align: center;
+    padding-top: 20vh;
+    font-size: 30px;
+    line-height: 45px;
+  }
+}
+@keyframes slide-in-content {
+  0% {
+    opacity: 0%;
+  }
+  15% {
+    opacity: 0%;
+  }
+  50% {
+    opacity: 100%;
+  }
+  100% {
+    opacity: 0%;
+  }
+}
+@keyframes shaking-postcard {
+  0% {
+    transform: rotate(-1deg);
+  }
+  50% {
+    transform: rotate(1deg);
+  }
+  100% {
+    transform: rotate(-1deg);
+  }
+}
+@keyframes enlarge {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.1);
+  }
+}
+.scene_1 {
+  height: 130vh;
+  width: 100%;
+  background: url("https://images.unsplash.com/photo-1559113202-d246b6d24670?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat fixed;
+  background-size: cover;
+}
+
+.scene_2 {
+  height: 105vh;
+  width: 100%;
+  background: url("https://images.unsplash.com/photo-1485199433301-8b7102e86995?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat fixed;
+  background-size: cover;
+  background-position: bottom;
+}
+
+.scene_3 {
+  height: 105vh;
+  width: 100%;
+  background: url("https://images.unsplash.com/photo-1512119003188-1c7b6420c3a8?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat fixed;
+  background-size: cover;
+  background-position: right;
+}
+
+.scene_4 {
+  height: 95vh;
+  width: 100%;
+  background: url("https://images.unsplash.com/photo-1579971030646-263a0ef4aa34?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat fixed;
+  background-size: cover;
+}
+
+.story_1 {
+  height: 60vh;
+  width: 100%;
+  background-color: #dd8158;
+}
+.story_1 p.title {
+  text-align: center;
+  padding-top: 25vh;
+  font-size: 30px;
+  line-height: 45px;
+  left: -50px;
+  color: #e5deb8;
+  animation: slide-in-title 5s infinite;
+  animation-timing-function: ease-in;
+}
+.story_1 p.content {
+  text-align: center;
+  padding-top: 2vh;
+  font-size: 35px;
+  line-height: 52.5px;
+  left: 25px;
+  font-family: "Liu Jian Mao Cao", cursive;
+  animation: slide-in-content 5s infinite;
+  animation-timing-function: ease-in;
+}
+
+.story_2 {
+  height: 60vh;
+  width: 100%;
+  background-color: #708a8b;
+}
+.story_2 p.title {
+  text-align: center;
+  padding-top: 25vh;
+  font-size: 30px;
+  line-height: 45px;
+  left: -50px;
+  color: #e5deb8;
+  animation: slide-in-title 5s infinite;
+  animation-timing-function: ease-in;
+}
+.story_2 p.content {
+  text-align: center;
+  padding-top: 2vh;
+  font-size: 35px;
+  line-height: 52.5px;
+  left: 25px;
+  font-family: "Liu Jian Mao Cao", cursive;
+  animation: slide-in-content 5s infinite;
+  animation-timing-function: ease-in;
+}
+
+.story_3 {
+  height: 60vh;
+  width: 100%;
+  background-color: #c2956e;
+}
+.story_3 p.title {
+  text-align: center;
+  padding-top: 25vh;
+  font-size: 30px;
+  line-height: 45px;
+  left: -50px;
+  color: #e5deb8;
+  animation: slide-in-title 5s infinite;
+  animation-timing-function: ease-in;
+}
+.story_3 p.content {
+  text-align: center;
+  padding-top: 2vh;
+  font-size: 35px;
+  line-height: 52.5px;
+  left: 25px;
+  font-family: "Liu Jian Mao Cao", cursive;
+  animation: slide-in-content 5s infinite;
+  animation-timing-function: ease-in;
+}
+
+.section-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  background-color: rgba(0, 0, 0, 0.35);
+  padding: 5vh 0;
+  transition-duration: 1s;
+}
+.section-container:hover {
+  background-color: #e5deb8;
+  font-size: 35px;
+}
+.section-container .card-container {
+  height: 430px;
+  width: 270px;
+  min-width: 189px;
+  transform: rotate(-1.5deg);
+  margin: 50px 27.5px;
+  background-color: white;
+  box-shadow: 6px 6px 5px rgba(0, 0, 0, 0.035);
+  opacity: 70%;
+  transition-duration: 1s;
+  animation: shaking-postcard 0.5s infinite;
+  animation-timing-function: ease-in-out;
+}
+.section-container .card-container:hover {
+  opacity: 100%;
+  animation: enlarge 2s;
+  animation-fill-mode: forwards;
+}
+.section-container .card-container:hover .tape {
+  display: none;
+}
+.section-container .card-container::before {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  height: 310px;
+  width: 230px;
+  left: 50%;
+  transform: translateX(-50%);
+  margin-top: 15.5px;
+}
+.section-container .card-container .tape {
+  position: absolute;
+  z-index: 1;
+  background-color: rgba(0, 0, 0, 0.35);
+  height: 50px;
+  width: 35px;
+  top: -25px;
+  right: 27px;
+  transform: rotate(15deg);
+  border-radius: 3px;
+}
+.section-container .card-container .name, .section-container .card-container .oneliner {
+  position: absolute;
+  z-index: 1;
+  max-width: 230px;
+  overflow: hidden;
+}
+.section-container .card-container .name {
+  color: #dd8158;
+  top: 378.4px;
+  right: 25px;
+  max-height: 48px;
+}
+.section-container .card-container .oneliner {
+  font-family: "Liu Jian Mao Cao", cursive;
+  font-size: 23.75px;
+  line-height: 24.9375px;
+  padding: 9.45px 13.5px;
+  transform: rotate(-5deg);
+  max-height: 72px;
+  top: 322.5px;
+  color: #708a8b;
+}
+
+.section-container.the_netherlands {
+  padding-top: 20vh;
+}
+
+.card-container[data-name=rotterdam]::before {
+  background: url("https://images.unsplash.com/photo-1565611487608-281f9c0cafb0?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1955&q=80") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=keukenhof]::before {
+  background: url("https://images.unsplash.com/photo-1520633713890-f5ebb76e727b?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=1950&q=80") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=amsterdam]::before {
+  background: url("https://images.unsplash.com/photo-1520672038346-9b20a2c9c173?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+  background-position: bottom;
+}
+
+.card-container[data-name=utrecht]::before {
+  background: url("https://images.unsplash.com/photo-1504170256316-286ed9e01f3c?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+  background-position: bottom;
+}
+
+.card-container[data-name=kinderdijk]::before {
+  background: url("https://images.unsplash.com/photo-1578835680903-9c9479a74ccd?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name="zannse schans"]::before {
+  background: url("https://images.unsplash.com/photo-1512119003188-1c7b6420c3a8?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=vienna]::before {
+  background: url("https://images.unsplash.com/photo-1573599852326-2d4da0bbe613?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=salzburg]::before {
+  background: url("https://images.unsplash.com/photo-1578221550905-5878f0ae715a?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=prague]::before {
+  background: url("https://images.unsplash.com/photo-1532631287453-22064af5316b?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name="cesky krumlov"]::before {
+  background: url("https://images.unsplash.com/photo-1518081711974-7adac3dd431b?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=brno]::before {
+  background: url("https://images.unsplash.com/photo-1510157789092-dc76c28fe131?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=barcelona]::before {
+  background: url("https://images.unsplash.com/photo-1579282240050-352db0a14c21?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=valencia]::before {
+  background: url("https://images.unsplash.com/photo-1565768502719-571073a68b4c?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=seville]::before {
+  background: url("https://images.unsplash.com/photo-1539243874586-04244e6402d7?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=warsaw]::before {
+  background: url("https://images.unsplash.com/photo-1575084347174-8121a343b1eb?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=gliwice]::before {
+  background: url("https://images.unsplash.com/photo-1529478490015-00f1a2f8f5cd?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=malmo]::before {
+  background: url("https://images.unsplash.com/photo-1517946276741-5a1b37424e4b?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=copenhagen]::before {
+  background: url("https://images.unsplash.com/photo-1527455425643-782083b04d19?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=lille]::before {
+  background: url("https://images.unsplash.com/photo-1531212528091-083218ae12ba?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=paris]::before {
+  background: url("https://images.unsplash.com/photo-1485199433301-8b7102e86995?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=luxemberg]::before {
+  background: url(none) no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=lisbon]::before {
+  background: url("https://images.unsplash.com/photo-1562250883-a18ef907fcab?ixlib=rb-1.2.1&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=porto]::before {
+  background: url("https://images.unsplash.com/photo-1569959220744-ff553533f492?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=london]::before {
+  background: url("https://images.unsplash.com/photo-1523540499309-18d7a30ddf76?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=berlin]::before {
+  background: url("https://images.unsplash.com/photo-1528502500164-ddfa429afa70?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=munich]::before {
+  background: url("https://images.unsplash.com/photo-1562811429-7e55fec63618?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=cologne]::before {
+  background: url("https://images.unsplash.com/photo-1543145478-4f07393854f7?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=milan]::before {
+  background: url("https://images.unsplash.com/photo-1574054093270-9d5944c641df?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=florence]::before {
+  background: url("https://images.unsplash.com/photo-1542752555-c623a7ea2889?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
+
+.card-container[data-name=venice]::before {
+  background: url("https://images.unsplash.com/photo-1528834007306-00e5bcb8ad39?ixlib=rb-1.2.1&ixid=eyJhcHBfaWQiOjEyMDd9&auto=format&fit=crop&w=900&q=60") no-repeat center;
+  background-size: cover;
+  max-width: 90%;
+  opacity: 50%;
+}
